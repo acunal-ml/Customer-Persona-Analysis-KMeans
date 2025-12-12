@@ -32,11 +32,11 @@ Based on the analysis, we identified **5 unique customer profiles**:
 
 | Cluster Color | Segment Name | Characteristics | Marketing Strategy |
 | :--- | :--- | :--- | :--- |
-| 🔵 **Blue** | **Temkinli Müşteriler (Cautious)** | High Income, Low Spending | Promote "Quality" & "Exclusivity". Avoid discount spam. |
-| 🔴 **Red** | **Standart Müşteriler (Standard)** | Medium Income, Medium Spending | Focus on retention. Offer standard loyalty rewards. |
-| 🟣 **Pink** | **Sevilen Müşteriler (VIP)** | High Income, High Spending | **Top Priority.** Assign personal shoppers, VIP access, and premium services. |
-| 🟢 **Cyan** | **Dikkatsiz Harcayanlar (Careless)** | Low Income, High Spending | Offer installment plans, "Buy Now Pay Later", and seasonal sales. |
-| 🟠 **Green** | **Tasarruflu Müşteriler (Sensible)** | Low Income, Low Spending | Target with essential product coupons and flash sales. |
+| 🔵 **Blue** | **Cautious Customers** | High Income, Low Spending | Promote "Quality" & "Exclusivity". Avoid discount spam. |
+| 🔴 **Red** | **Standard Customers** | Medium Income, Medium Spending | Focus on retention. Offer standard loyalty rewards. |
+| 🟣 **Pink** | **VIP Customers** | High Income, High Spending | **Top Priority.** Assign personal shoppers, VIP access, and premium services. |
+| 🟠 **Cyan** | **Careless Customers** | Low Income, High Spending | Offer installment plans, "Buy Now Pay Later", and seasonal sales. |
+| 🟢 **Green** | **Sensible Customers** | Low Income, Low Spending | Target with essential product coupons and flash sales. |
 
 ## 🛠️ Technologies Used
 * **Python**: Core programming language.
@@ -52,4 +52,5 @@ Based on the analysis, we identified **5 unique customer profiles**:
 This project demonstrates that customer data is not just numbers; it's a story of behavior. By leveraging clustering algorithms, we transformed raw data into actionable business intelligence, providing a clear roadmap for personalized marketing.
 
 ---
+
 *Author: [Ahmet Canberk UNAL/https://www.linkedin.com/in/ahmet-canberk-ünal-906688166]*
